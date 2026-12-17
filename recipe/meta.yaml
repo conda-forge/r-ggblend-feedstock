@@ -3,7 +3,7 @@
 
 package:
   name: r-ggblend
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7fd1b4152eed34310fdc5aaf216b3cf499fc377ff2675402ea42d287e3b1525f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
